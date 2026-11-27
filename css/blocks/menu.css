@@ -14,7 +14,6 @@
 }
 .menu__photo-box {
   width: 53.125%; 
-  max-width: 1020px;
   height: 772px;
   flex-shrink: 0;
 }
