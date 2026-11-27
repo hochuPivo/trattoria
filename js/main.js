@@ -59,45 +59,15 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
-  const protoModal = document.getElementById('protoModal');
-  const protoModalClose = document.getElementById('protoModalClose');
-  const openProtoModal = (e) => {
-    if (e) e.preventDefault();
-    if (protoModal) {
-      protoModal.classList.add('proto-modal--active');
-    }
-  };
-  const closeProtoModal = () => {
-    if (protoModal) {
-      protoModal.classList.remove('proto-modal--active');
-    }
-  };
-  if (protoModalClose) {
-    protoModalClose.addEventListener('click', closeProtoModal);
-  }
-  if (protoModal) {
-    protoModal.addEventListener('click', (e) => {
-      if (e.target === protoModal) {
-        closeProtoModal();
-      }
-    });
-  }
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && protoModal && protoModal.classList.contains('proto-modal--active')) {
-      closeProtoModal();
-    }
-  });
   const bookingForm = document.getElementById('bookingForm');
   if (bookingForm) {
     bookingForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      bookingForm.reset();
-      openProtoModal();
     });
   }
   document.querySelectorAll('a[href^="tel:"], .socials__link, .menu__cta').forEach(elem => {
     elem.addEventListener('click', (e) => {
-      openProtoModal(e);
+      e.preventDefault();
     });
   });
 });
