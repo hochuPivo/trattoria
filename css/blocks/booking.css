@@ -23,9 +23,7 @@
   flex-shrink: 0;
 }
 .booking__image-box {
-  width: calc(53.125vw - var(--container-padding-desktop) - 316px - 10px);
-  max-width: 614px;
-  min-width: 0;
+  width: 614px;
   flex-shrink: 0;
 }
 .booking__image {
